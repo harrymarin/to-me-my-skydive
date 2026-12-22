@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>To me, my skydive</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".64" y2="1">
+      <stop stop-color="#101640"/>
+      <stop offset=".56" stop-color="#134783"/>
+      <stop offset="1" stop-color="#2489cb"/>
+    </linearGradient>
+    <radialGradient id="haze" cx=".13" cy=".98" r=".72">
+      <stop stop-color="#4ceac5"/>
+      <stop offset=".64" stop-color="#00b8f1" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#3665ed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wing" x1="0" y1=".9" x2=".6" y2=".1">
+      <stop stop-color="#9feaff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="1" x2=".6" y2="0">
+      <stop stop-color="#5296fd"/>
+      <stop offset="1" stop-color="#83e7ff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="78" y="78" width="868" height="868" rx="206"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M76 76H948V948H76Z"/>
+    <path fill="url(#haze)" d="M76 76H948V948H76Z"/>
+    <path d="M90 818Q535 990 975 639V949H64Z" fill="#d1ffff" opacity=".085"/>
+    <path d="M66 873Q643 1009 966 756V971H64Z" fill="#ddffff" opacity=".11"/>
+    <path d="M198 363V402M258 314V450M318 269V495M378 319V446M438 362V401" stroke="#84efe6" stroke-linecap="round" stroke-width="31"/>
+    <path d="M797 224 684 724 546 567 395 532Z" fill="#061034" opacity=".14" transform="translate(6 18)"/>
+    <path d="M512 584 532 747 621 631 781 255Z" fill="url(#fold)"/>
+    <path d="M392 535Q375 526 395 512L793 224Q802 219 803 228L512 584Z" fill="url(#wing)"/>
+    <path d="M529 746 557 611 793 234 589 664Z" fill="#b5efff"/>
+    <path d="M557 610 795 224Q810 218 807 236L706 737Q703 755 687 740Z" fill="#f7ffff"/>
+    <path d="M250 730Q345 661 436 640M334 776Q388 738 452 715" stroke="#d8fffa" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <rect x="83" y="83" width="858" height="858" rx="201" stroke="#a0defb" stroke-opacity=".24" stroke-width="10" fill="none"/>
+  </g>
+</svg>

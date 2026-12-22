@@ -1,0 +1,37 @@
+To me, my skydive
+
+An independent native macOS adaptation of Parachute v0.3.0 by AdamNaghs
+and contributors, distributed under Apache License 2.0.
+Copyright 2026 AdamNaghs.
+https://github.com/AdamNaghs/parachute/tree/341a4ebc6b5094e6561bcc6fc7ea8d7ffd2ebc05
+
+Changes include a Swift menu bar app, a C speech pipeline, local phrase
+calibration, explicit mute and quit actions, signed-process checks, a new
+voice lifecycle, an original icon and synthesized feedback. The text tables
+in Resources/Keywords are derived from the Parachute tokenizer using the
+public GigaSpeech keyword model. The original keyboard driver is excluded.
+
+This project is independent of OpenAI and the Parachute maintainers.
+Product names are used to identify compatible software.
+
+Build-time downloads and the locally built app
+
+- sherpa-onnx and sherpa-onnx-core 2.0.4, Apache License 2.0.
+  https://github.com/k2-fsa/sherpa-onnx
+  The build copies its license from the Python distribution into the app.
+- ONNX Runtime, Microsoft, MIT license. See ONNXruntime-LICENSE.txt and
+  ONNXruntime-notices.txt for third-party notices. The build fetches the
+  latter from the upstream v1.28.2 release and verifies it with SHA-256.
+  https://github.com/microsoft/onnxruntime
+- GigaSpeech keyword spotter, Apache License 2.0, and Silero VAD, MIT.
+  Model sources and licensing are listed in the corresponding .LICENSE.txt files.
+- NVIDIA Parakeet TDT-CTC 110M English by NVIDIA, licensed under CC BY 4.0.
+  https://huggingface.co/nvidia/parakeet-tdt_ctc-110m
+  https://creativecommons.org/licenses/by/4.0/
+  The build uses the quantized CTC ONNX export published by sherpa-onnx.
+  https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet_tdt_ctc_110m-en-36000-int8.tar.bz2
+  The app renames the model and token files without further changes.
+  See CC-BY-4.0.txt.
+
+The source tree contains notices in Resources/Licenses. The locally built
+application includes these notices in Contents/Resources/Licenses.

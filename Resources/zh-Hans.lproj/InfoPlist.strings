@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "在本机识别唤醒和退出口令。本工具不保存录音。";
+"NSAppleEventsUsageDescription" = "仅在唤醒时请求 OpenAI 桌面应用打开 Skydive。";

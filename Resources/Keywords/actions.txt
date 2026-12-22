@@ -1,0 +1,5 @@
+▁ST O P :0.65 #0.02 @stop
+▁START :0.65 #0.02 @start
+▁STA ND ▁DOWN :0.65 #0.02 @stand_down
+▁STA ND ▁BY :0.65 #0.02 @stand_by
+▁ST O CK :0.65 #0.02 @stock

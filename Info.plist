@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key><array><string>en</string><string>zh-Hans</string></array>
+    <key>CFBundleDisplayName</key><string>To me, my skydive</string>
+    <key>CFBundleExecutable</key><string>MySkydive</string>
+    <key>CFBundleIconFile</key><string>SkydiveVoice.icns</string>
+    <key>CFBundleIdentifier</key><string>org.tomemyskydive.mac</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>To me, my skydive</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>14.2</string>
+    <key>LSUIElement</key><true/>
+    <key>LSMultipleInstancesProhibited</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSMicrophoneUsageDescription</key><string>Listen for wake and exit phrases locally. The controller saves no audio recordings.</string>
+    <key>NSAppleEventsUsageDescription</key><string>Ask the OpenAI desktop app to open Skydive when you say a wake phrase.</string>
+    <key>NSHumanReadableCopyright</key><string>To me, my skydive contributors. Based on Parachute by AdamNaghs and contributors. Apache 2.0.</string>
+</dict>
+</plist>
